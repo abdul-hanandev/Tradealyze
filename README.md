@@ -64,6 +64,6 @@ Latency, throughput, concurrency limits and memory safety have not been independ
 
 ## Author
 
-[Abdul Hanan](https://github.com/abdul-hanandev) — Software Engineer and Co-Founder & Technical Lead at [Hantalyze](https://hantalyze.com), pursuing BS Computer Science at the University of the Punjab.
+[Abdul Hanan](https://github.com/abdul-hanandev) — Software Engineer and Co-Founder & CEO of [Hantalyze](https://hantalyze.com).
 
 [LinkedIn](https://www.linkedin.com/in/abdul-hanandev/) · [GitHub](https://github.com/abdul-hanandev) · [Hantalyze](https://hantalyze.com)
